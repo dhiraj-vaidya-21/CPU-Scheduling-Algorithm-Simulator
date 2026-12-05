@@ -72,6 +72,11 @@ Formulas & Performance Metrics
 | **CPU Utilization** | $\frac{\text{Total Busy Time}}{\text{Total Time}} \times 100\%$ | Core efficiency percentage |
 | **Throughput** | $\frac{\text{Completed Processes}}{\text{Total Time}}$ | Processes completed per unit time |
 
+Screenshot
+<img width="1917" height="950" alt="Screenshot 2026-12-05 211523" src="https://github.com/user-attachments/assets/bf185940-e5d5-467d-bebe-1b8796572186" />
+<img width="1919" height="951" alt="Screenshot 2026-12-05 211543" src="https://github.com/user-attachments/assets/199b64af-9c7c-4fb7-a605-15c3fcdae171" />
+<img width="1919" height="951" alt="Screenshot 2026-12-05 211616" src="https://github.com/user-attachments/assets/77b7a898-98f3-469f-9339-aef090fb7e4d" />
+
 Project Architecture
 
 ```
